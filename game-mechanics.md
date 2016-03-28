@@ -4,7 +4,16 @@ Gebouwen maken grondstoffen en beïnvloeden properties. Eén van de belangrijkst
 De inwoners doen de banen. De speler kan zelf aangeven welke banen prioriteit hebben. Standaard staan de banen, die te maken hebben met de voedselproductie als hoogste prioriteit aangegeven, zaken, die met veiligheid te maken hebben hebben de tweede prioriteit. Inwoners kunnen ook vast aangewezen worden aan een gebouw. Hun baan verandert dan automatisch niet meer. Het voordeel hiervan is dat zij zich steeds meer gaan bekwamen en sneller en beter kunnen werken. Nadeel is dat zij niet meer automatisch werken aan zaken die een hogere prioriteit hebben. In productie gebouwen ontstaat automatisch een tweede baan "leerling" wanneer een inwoner level 5 in deze baan weet te bemachtigen. Op die manier wordt de kennis overgedragen en kunnen inwoners steeds hogere levels bereiken. De leerling zal 80% van de ervaring hebben van de meester. Bij het overlijden van de meester, zal de leerling in zijn plaats komen en een nieuwe leerling aannemen.
 
     inwoner = {
-        leeftijd:
+        leeftijd: 23
+        baan: [ 
+        { boer: {exp: 12, level: 2}},
+        { houthakker: { exp: 3, level 1}},
+        { soldaat: { exp: 5, level 1}}
+        ],
+        hp: 20,
+        str: 12,
+        int: 10
+    }
 
 
 ##Basis gebouwen
