@@ -6,9 +6,9 @@ De inwoners doen de banen. De speler kan zelf aangeven welke banen prioriteit he
     inwoner = {
         leeftijd: 23
         baan: [ 
-        { boer: {exp: 12, level: 2}},
-        { houthakker: { exp: 3, level 1}},
-        { soldaat: { exp: 5, level 1}}
+        { boer: { exp: 12, level: 2 }},
+        { houthakker: { exp: 3, level: 1 }},
+        { soldaat: { exp: 5, level: 1 }}
         ],
         hp: 20,
         str: 12,
