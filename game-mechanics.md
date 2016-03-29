@@ -1,7 +1,16 @@
 speler heeft gebouwen, grondstoffen, properties en inwoners.
 
     player = {
+        meta: {},
         inventory: [],
+        gebouwen: [],
+        inwoners: [],
+        social: {
+            berichten: [],
+            vrienden: [],
+            vriendschapsverzoeken: [],
+            suggesties: [],
+        }
 
     
 
