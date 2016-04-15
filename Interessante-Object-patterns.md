@@ -1,4 +1,4 @@
-    var Entity = function(_id, type) {
+`var Entity = function(_id, type) {
   return {
     _id: _id,
     x: 0,
@@ -92,4 +92,4 @@ enemies[3].destroy();
 Entity.count();
 Entity.showAllTypes();
 console.log(player1.mapToScreen());
-console.log(player1.screenToMap());
+console.log(player1.screenToMap());`
